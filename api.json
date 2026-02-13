@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "schema_version": "1.0.0",
+    "last_updated": "2026-02-13",
+    "repository": "https://github.com/wyrdness/strzyga",
+    "maintainers": [
+      {
+        "name": "Wyrdness Team",
+        "github": "wyrdness",
+        "role": "maintainer"
+      }
+    ],
+    "license": {
+      "data": "CC0-1.0",
+      "content": "CC-BY-4.0"
+    }
+  },
+  "phenomenon": {
+    "id": "strzyga",
+    "name": "Strzyga - The Polish Demon-Vampire",
+    "aliases": [],
+    "category": "IN_VAMPIRE_FOLKLORE:_A_LIVING_VAMPIRE_WHOSE_DEMONIC_NATURE_IS_INTEGRAL_FROM_BIRTH_RATHER_THAN_ACQUIRED_THROUGH_DEATH._THIS_CREATURE_BRIDGES_THE_GAP_BETWEEN_HUMAN_AND_MONSTER,_NEVER_FULLY_BELONGING_TO_EITHER_WORLD.",
+    "subcategory": "Unknown",
+    "tags": [
+      "in-folklore."
+    ],
+    "status": "documented",
+    "description": {
+      "summary": "The **strzyga** (also spelled *strzygi*, *striga*, or *strzygoń*) is a terrifying undead creature from Polish folklore—a demon-vampire hybrid born with two souls, one human and one demonic.",
+      "full": "The **strzyga** (also spelled *strzygi*, *striga*, or *strzygoń*) is a terrifying undead creature from Polish folklore—a demon-vampire hybrid born with two souls, one human and one demonic. Unlike the Slavic *upyr* or Romanian *strigoi*, the strzyga possesses unique characteristics: it is alive during the day but its demonic soul leaves the body at night to feed on human blood and life force. This dual-souled nature makes the strzyga one of the most dangerous entities in Polish demonology. According to tradition, a child born with teeth, a second heart, two rows of teeth, or a caul is suspected of being a strzyga. During daylight, the person appears normal, though may exhibit unusual behavior, strength, or intelligence. At night, the demonic soul exits through the mouth (leaving the body in death-like sleep) and hunts for victims, drinking blood and consuming organs—particularly favoring hearts. The strzyga represents a unique category in vampire folklore: a living vampire whose demonic nature is integral from birth rather than acquired through death. This creature bridges the gap between human and monster, never fully belonging to either world."
+    },
+    "etymology": {
+      "origin": "Unknown",
+      "meaning": "To be documented",
+      "first_use": "Unknown"
+    }
+  },
+  "classification": {
+    "taxonomy": {
+      "category": "IN_VAMPIRE_FOLKLORE:_A_LIVING_VAMPIRE_WHOSE_DEMONIC_NATURE_IS_INTEGRAL_FROM_BIRTH_RATHER_THAN_ACQUIRED_THROUGH_DEATH._THIS_CREATURE_BRIDGES_THE_GAP_BETWEEN_HUMAN_AND_MONSTER,_NEVER_FULLY_BELONGING_TO_EITHER_WORLD.",
+      "type": "Unknown",
+      "subtype": "Unknown",
+      "variant": "Unknown"
+    },
+    "related_phenomena": []
+  },
+  "characteristics": {
+    "physical": {
+      "features": [],
+      "morphology": "See README.md for detailed physical description"
+    },
+    "abilities": [],
+    "behavior": {
+      "activity_period": "unknown",
+      "disposition": "unknown",
+      "habitat_preference": []
+    }
+  },
+  "distribution": {
+    "range": {
+      "description": "Unknown",
+      "continents": [],
+      "countries": [],
+      "regions": []
+    },
+    "hotspots": [],
+    "temporal": {
+      "first_recorded": {
+        "date": "Unknown",
+        "circa": true,
+        "source": "Traditional folklore"
+      }
+    }
+  },
+  "history": {
+    "origins": {
+      "cultural_roots": "Unknown",
+      "earliest_accounts": "See README.md for historical details",
+      "folklore_connections": "Unknown"
+    },
+    "timeline": []
+  },
+  "sightings": {
+    "statistics": {
+      "total_documented": 0,
+      "verified": 0,
+      "disputed": 0,
+      "debunked": 0
+    },
+    "notable": [],
+    "database_path": "./sightings/"
+  },
+  "evidence": {
+    "physical": [],
+    "photographic": [],
+    "video": [],
+    "audio": [],
+    "trace": []
+  },
+  "theories": {
+    "paranormal": [],
+    "scientific": [],
+    "skeptical": []
+  },
+  "cultural": {
+    "folklore": {
+      "traditions": [],
+      "stories": [],
+      "beliefs": "See README.md for cultural context"
+    },
+    "popular_culture": {
+      "literature": [],
+      "film_tv": [],
+      "games": [],
+      "other": []
+    }
+  },
+  "research": {
+    "researchers": [],
+    "organizations": [],
+    "ongoing_studies": "None documented"
+  },
+  "sources": []
+}
