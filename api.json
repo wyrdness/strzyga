@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-08",
     "repository": "https://github.com/wyrdness/strzyga",
     "maintainers": [
       {
@@ -16,71 +16,127 @@
       "content": "CC-BY-4.0"
     }
   },
+
   "phenomenon": {
     "id": "strzyga",
-    "name": "Strzyga - The Polish Demon-Vampire",
-    "aliases": [],
-    "category": "IN_VAMPIRE_FOLKLORE:_A_LIVING_VAMPIRE_WHOSE_DEMONIC_NATURE_IS_INTEGRAL_FROM_BIRTH_RATHER_THAN_ACQUIRED_THROUGH_DEATH._THIS_CREATURE_BRIDGES_THE_GAP_BETWEEN_HUMAN_AND_MONSTER,_NEVER_FULLY_BELONGING_TO_EITHER_WORLD.",
-    "subcategory": "Unknown",
-    "tags": [
-      "in-folklore."
+    "name": "Strzyga",
+    "aliases": [
+      { "name": "Strzygi", "language": "Polish", "meaning": "Plural form" },
+      { "name": "Strzygoń", "language": "Polish", "meaning": "Masculine form used in some regional traditions" },
+      { "name": "Striga", "language": "Latin / Polish variant", "meaning": "Latin root; a screech-owl or blood-drinking demon; source of the Polish term" },
+      { "name": "Strigă", "language": "Romanian", "meaning": "Romanian cognate; related but distinct vampire tradition" }
     ],
-    "status": "documented",
+    "category": "UNDEAD",
+    "subcategory": "Slavic vampire-demon hybrid / dual-souled undead",
+    "tags": [
+      "polish",
+      "slavic",
+      "vampire",
+      "folklore",
+      "undead",
+      "demon",
+      "dual-soul",
+      "nocturnal",
+      "owl",
+      "eastern-europe",
+      "rural-folklore"
+    ],
+    "status": "historical",
     "description": {
-      "summary": "The **strzyga** (also spelled *strzygi*, *striga*, or *strzygoń*) is a terrifying undead creature from Polish folklore—a demon-vampire hybrid born with two souls, one human and one demonic.",
-      "full": "The **strzyga** (also spelled *strzygi*, *striga*, or *strzygoń*) is a terrifying undead creature from Polish folklore—a demon-vampire hybrid born with two souls, one human and one demonic. Unlike the Slavic *upyr* or Romanian *strigoi*, the strzyga possesses unique characteristics: it is alive during the day but its demonic soul leaves the body at night to feed on human blood and life force. This dual-souled nature makes the strzyga one of the most dangerous entities in Polish demonology. According to tradition, a child born with teeth, a second heart, two rows of teeth, or a caul is suspected of being a strzyga. During daylight, the person appears normal, though may exhibit unusual behavior, strength, or intelligence. At night, the demonic soul exits through the mouth (leaving the body in death-like sleep) and hunts for victims, drinking blood and consuming organs—particularly favoring hearts. The strzyga represents a unique category in vampire folklore: a living vampire whose demonic nature is integral from birth rather than acquired through death. This creature bridges the gap between human and monster, never fully belonging to either world."
+      "summary": "The strzyga is a usually female demon from Polish Slavic folklore — a dual-souled being born with two hearts and two rows of teeth, whose demonic soul leaves the body after death to prey on the living by drinking blood and consuming organs.",
+      "full": "The strzyga (Polish, usually feminine; plural strzygi) is a creature from Polish and broader Slavic folklore occupying a unique position in vampire tradition. Unlike the conventional undead vampire who becomes monstrous through death, the strzyga is born with two souls — one human and one demonic — and two hearts, sometimes with two sets of teeth (the second barely visible) or other physical markers that identify the condition at birth. Children born with teeth already developed were also considered potential strzygi. The strzyga dies young, typically in childhood or early adulthood, and only one of the two souls passes to the afterlife. The remaining demonic soul animates the body, which rises as an undead creature. After death, the strzyga flies at night in the form of an owl, attacking travelers on lonely roads and woodland wanderers, drinking blood and consuming internal organs — with particular appetite for the heart and liver. The strzyga could temporarily satisfy itself with animal blood. In some traditions the strzyga resembles a banshee-like figure, heralding imminent death. Communities had specific countermeasures: decapitating the suspected strzyga corpse and burying the head separately, driving a stake through the body, burning the remains, or burying the body face-down with a sickle positioned around the head to prevent it from rising. Scattering poppy seeds near the grave forced the strzyga to stop and count before it could proceed, allowing time for protection. The strzyga tradition remained active in Polish rural communities through the late 19th and early 20th century, as documented in Władysław Reymont's Nobel Prize-winning novel Chłopi (The Peasants)."
     },
     "etymology": {
-      "origin": "Unknown",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "According to philologist Aleksander Brückner, the Polish strzyga derives from the Latin strix (plural striges) — a screech-owl or monstrous bird that fed on human flesh and blood in Roman and Greek mythology. The root spread into Slavic languages and Romanian (strigă), Albanian, and Hungarian cognates.",
+      "meaning": "From Latin strix: screech-owl; blood-drinking demon. The original Latin term appears in Ovid's Fasti and Pliny's Natural History as a blood-drinking, child-threatening nocturnal creature.",
+      "first_use": "The Latin strix tradition is attested in Roman literature (Ovid, 1st century CE). The Polish strzyga appears in medieval and early modern sources; remains documented in rural Polish folklore through at least the early 20th century."
     }
   },
+
   "classification": {
     "taxonomy": {
-      "category": "IN_VAMPIRE_FOLKLORE:_A_LIVING_VAMPIRE_WHOSE_DEMONIC_NATURE_IS_INTEGRAL_FROM_BIRTH_RATHER_THAN_ACQUIRED_THROUGH_DEATH._THIS_CREATURE_BRIDGES_THE_GAP_BETWEEN_HUMAN_AND_MONSTER,_NEVER_FULLY_BELONGING_TO_EITHER_WORLD.",
-      "type": "Unknown",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "category": "UNDEAD",
+      "type": "Slavic vampire-demon",
+      "subtype": "Dual-souled living/undead hybrid",
+      "variant": "Polish (primary); cognates in Romanian, Albanian, Hungarian traditions"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "strigoi", "name": "Strigoi", "relationship": "similar", "description": "Romanian undead vampire; shares the Latin strix etymological root and some characteristics but is a distinct tradition" },
+      { "id": "upior", "name": "Upiór", "relationship": "related", "description": "Polish and broader Slavic vampire tradition; the strzyga is sometimes distinguished from the upiór by its living-born dual-soul nature" },
+      { "id": "strix", "name": "Strix (Roman)", "relationship": "related", "description": "The Roman strix — blood-drinking, owl-like nocturnal demon — is the direct etymological and conceptual ancestor of the strzyga" },
+      { "id": "vampire", "name": "Vampire (general)", "relationship": "related", "description": "The strzyga belongs to the broader Eastern European vampire complex but with the distinctive feature of being born rather than made" }
+    ]
   },
+
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "features": [
+        { "feature": "Two sets of teeth", "description": "A second set of teeth, barely visible, is one of the primary birth markers identifying a potential strzyga", "frequency": "common" },
+        { "feature": "Two hearts", "description": "Born with two hearts — one human, one demonic — which cannot be detected externally", "frequency": "common" },
+        { "feature": "Owl form after death", "description": "The undead strzyga travels and attacks in the form of an owl at night", "frequency": "always" },
+        { "feature": "Visible birth markers", "description": "Newborns with already-developed teeth, somnambulism (sleepwalking), or absence of armpit hair were identified as potential strzygi", "frequency": "occasional" },
+        { "feature": "Normal human appearance in life", "description": "During their lifetime the strzyga appears as a normal person, though they may show unusual traits (intelligence, strength, somnambulism)", "frequency": "always" }
+      ],
+      "morphology": "During life, a normal-appearing human. After death, the demonic soul animates the body or travels as an owl. The strzyga occupies an unusual position in the undead taxonomy: it is a living vampire whose demonic nature is congenital rather than acquired through death and reanimation."
     },
-    "abilities": [],
+    "abilities": [
+      { "ability": "Owl transformation", "description": "After death, the strzyga flies at night in owl form to find victims", "frequency": "always", "evidence_level": "folklore" },
+      { "ability": "Blood drinking", "description": "The primary predatory behavior: the strzyga drinks the blood of victims encountered on lonely roads and in forests at night", "frequency": "always", "evidence_level": "folklore" },
+      { "ability": "Organ consumption", "description": "The strzyga also consumes internal organs of victims, particularly the heart and liver", "frequency": "common", "evidence_level": "folklore" },
+      { "ability": "Death herald", "description": "In some traditions, the strzyga's appearance or cry heralds the imminent death of a community member, functioning like a banshee", "frequency": "occasional", "evidence_level": "folklore" },
+      { "ability": "Animal blood substitution", "description": "The strzyga can temporarily satisfy its hunger with animal blood, delaying the need to attack humans", "frequency": "occasional", "evidence_level": "folklore" }
+    ],
     "behavior": {
-      "activity_period": "unknown",
-      "disposition": "unknown",
-      "habitat_preference": []
+      "activity_period": "nocturnal",
+      "disposition": "aggressive",
+      "social_structure": "solitary",
+      "habitat_preference": ["lonely roads", "forests", "rural areas", "graveyards"],
+      "diet": "Blood and internal organs of human victims; can substitute animal blood",
+      "patterns": [
+        "Attacks at night in owl form on travelers and those who wander into forests",
+        "Targets the blood and organs (especially heart and liver) of victims",
+        "The counting compulsion: scattering poppy seeds forces the strzyga to count before proceeding",
+        "Can be temporarily repelled by crosses, holy water, and other Christian protective measures",
+        "Must return to the body before dawn"
+      ]
     }
   },
+
   "distribution": {
     "range": {
-      "description": "Unknown",
-      "continents": [],
-      "countries": [],
-      "regions": []
+      "description": "Primarily Polish folklore, with cognate traditions in Romanian, Albanian, and Hungarian folk belief. The broader strix tradition extends throughout the ancient and medieval Mediterranean and Eastern European world.",
+      "continents": ["Europe"],
+      "countries": ["Poland"],
+      "regions": ["Rural Poland", "Broadly: Eastern Europe and former Polish-Lithuanian Commonwealth territories"]
     },
     "hotspots": [],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
+        "date": "1200-01-01",
         "circa": true,
-        "source": "Traditional folklore"
-      }
+        "source": "Latin strix tradition attested from Roman period; Polish strzyga documented in medieval and early modern sources; persisting in rural tradition through the early 20th century"
+      },
+      "peak_activity_periods": [
+        { "period": "Medieval–19th century", "description": "Period of active belief and protective practice in rural Polish communities" },
+        { "period": "Late 19th–early 20th century", "description": "Period documented by folklorists and depicted in literature; Reymont's Chłopi (1904–1909) captures the tradition in its late phase" }
+      ],
+      "seasonal_patterns": "No specific seasonal pattern; attacks documented throughout the year on nocturnal travelers."
     }
   },
+
   "history": {
     "origins": {
-      "cultural_roots": "Unknown",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "The strzyga tradition derives from the Roman strix — a blood-drinking, screech-owl-like nocturnal demon described in Ovid's Fasti and Pliny's Natural History. The concept entered Slavic folklore during the medieval period and was adapted into the specific dual-soul, congenitally demonic framework of the Polish tradition. The strzyga bridges the Roman/classical tradition and the Eastern European vampire complex.",
+      "earliest_accounts": "The Latin strix tradition: Ovid, Fasti (1st century CE). The Polish strzyga: documented in medieval and early modern records; persisting through the early 20th century in rural communities. Władysław Reymont's Nobel Prize-winning Chłopi (The Peasants, 1904–1909) depicts the strzyga belief as a living part of late 19th-century rural Polish life.",
+      "folklore_connections": "Related to: the Romanian strigoi (shares Latin strix root); the broader Eastern European vampire complex (upiór, vrykolakas, etc.); the Roman strix; medieval succubus/demonic possession traditions. The 'counting compulsion' (scattering objects the creature must count) is a cross-cultural motif also appearing in vampire traditions from Romania, Serbia, and Greece."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "0001-01-01", "event": "Ovid's Fasti describes the strix — a blood-drinking nocturnal owl-demon threatening children — establishing the Latin ancestor of the strzyga tradition", "significance": "Classical Roman textual source for the strix concept", "source": "Ovid, Fasti (c. 8 CE)" },
+      { "date": "1904-01-01", "event": "Władysław Reymont begins publication of Chłopi (The Peasants), which depicts strzyga belief as an active part of late 19th-century Polish rural life; the novel wins the Nobel Prize in Literature in 1924", "significance": "Most important literary documentation of the strzyga tradition in its lived context", "source": "Reymont, W.S., Chłopi (The Peasants) (1904–1909)" }
+    ],
+    "modern_era": "The strzyga has passed out of active folk belief in Poland but survives in literary and folkloric scholarship, and has been revived in contemporary Polish fantasy literature and game design. The creature features in the Witcher series (Polish fantasy novels by Andrzej Sapkowski), which brought the strzyga to international attention."
   },
+
   "sightings": {
     "statistics": {
       "total_documented": 0,
@@ -91,35 +147,126 @@
     "notable": [],
     "database_path": "./sightings/"
   },
+
   "evidence": {
     "physical": [],
     "photographic": [],
     "video": [],
     "audio": [],
-    "trace": []
+    "trace": [],
+    "documentary": [
+      {
+        "id": "strzyga-evidence-reymont",
+        "type": "archive",
+        "name": "Chłopi (The Peasants) by Władysław Reymont (1904–1909)",
+        "date": "1904-01-01",
+        "description": "Nobel Prize-winning Polish novel depicting strzyga belief as an active element of late 19th-century rural Polish folk life.",
+        "status": "verified",
+        "analysis": "Primary literary evidence that the strzyga tradition was a living belief in rural Poland through the early 20th century.",
+        "source": "Reymont, W.S. (1904–1909), Chłopi"
+      }
+    ]
   },
+
   "theories": {
-    "paranormal": [],
-    "scientific": [],
-    "skeptical": []
+    "paranormal": [
+      {
+        "name": "Dual-soul congenital damnation",
+        "description": "The traditional folk explanation: certain individuals are born with two souls — one human, one demonic — due to supernatural circumstances. When this person dies, only the human soul departs; the demonic soul remains and animates the corpse. The creature's predatory nature is entirely a function of the demonic soul's nature.",
+        "proponents": ["Polish folk tradition"],
+        "evidence_cited": ["Birth markers (double teeth, double heart, born with teeth, somnambulism) identified as diagnostic signs", "Internal consistency of the tradition across regions and time periods"]
+      }
+    ],
+    "scientific": [
+      {
+        "name": "Premature burial and disease",
+        "description": "Historians of vampire belief (Paul Barber and others) argue that the vampire complex across Eastern Europe reflects community responses to poorly understood disease outbreaks, the physiological processes of decomposition (which medieval communities misinterpreted as evidence of continued life), and the psychological need to explain unusual deaths.",
+        "proponents": ["Paul Barber", "Comparative folklorists"],
+        "evidence_cited": ["Exhumations in vampire scares often produced bodies in states of decomposition misread as undead activity", "Vampire belief peaks correlate with epidemic disease periods", "Protective practices (decapitation, staking) prevent the bloating and visible decomposition that could be misinterpreted as continued life"]
+      }
+    ],
+    "skeptical": [
+      {
+        "name": "Folklore encoding of birth defect anxiety",
+        "description": "The strzyga's birth markers (double teeth, double heart, born with teeth) may reflect community anxiety about developmental abnormalities in newborns. Labeling such children as strzygi provided an explanatory framework for infant and early-childhood mortality that was otherwise inexplicable.",
+        "proponents": ["Folklore scholars"],
+        "evidence_cited": ["The birth markers are plausible medical conditions (neonatal teeth, congenital heart defects) that would have been both observable and poorly understood", "The strzyga's early death is built into the tradition as an expected feature", "Similar infant-stigmatizing beliefs exist in many cultures as explanations for childhood mortality"]
+      }
+    ]
   },
+
   "cultural": {
     "folklore": {
-      "traditions": [],
-      "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "traditions": [
+        "Polish rural oral tradition",
+        "Broader Eastern European vampire complex",
+        "Medieval Christian demonological framework applied to Slavic folk belief"
+      ],
+      "stories": [
+        "Children born with visible teeth or signs of double dentition are identified at birth as potential strzygi",
+        "The strzyga dies young; neighbors exhume the body and decapitate it or bury it face-down with a sickle to prevent rising",
+        "Travelers attacked on lonely roads at night by an owl that feeds on blood and organs",
+        "Scattering poppy seeds causes the strzyga to stop and count, allowing escape"
+      ],
+      "beliefs": "The strzyga occupies an unusual and troubling position in folk cosmology: it is a person who is cursed from birth, through no fault of their own, to become a monster after death. Communities facing such individuals had to balance pity for the person with fear of what they would become. Protective measures were applied after death rather than during life, reflecting this ambivalence."
     },
     "popular_culture": {
-      "literature": [],
-      "film_tv": [],
-      "games": [],
+      "literature": [
+        "Władysław Reymont, Chłopi (The Peasants) (1904–1909) — Nobel Prize-winning novel depicting strzyga belief",
+        "Andrzej Sapkowski, The Witcher series (1986–present) — the strzyga appears as a major creature in the first story, The Witcher (1986), and the subsequent series; greatly expanded international awareness of the creature"
+      ],
+      "film_tv": [
+        "The Witcher (Netflix series, 2019–present) — strzyga features prominently in Season 1"
+      ],
+      "games": [
+        "The Witcher (CD Projekt Red video game series, 2007–2015) — strzyga is a recurring enemy and boss"
+      ],
       "other": []
     }
   },
+
   "research": {
-    "researchers": [],
+    "researchers": [
+      { "name": "Aleksander Brückner", "affiliation": "Polish philologist and historian (1856–1939)", "contribution": "Documented the etymology of strzyga from Latin strix; key academic source for the linguistic history of the term", "period": "Late 19th–early 20th century" },
+      { "name": "Paul Barber", "affiliation": "Independent scholar", "contribution": "Vampires, Burial, and Death (1988): placed the Eastern European vampire complex, including related traditions, in a folkloric and forensic context", "period": "1980s" }
+    ],
     "organizations": [],
-    "ongoing_studies": "None documented"
+    "ongoing_studies": "The strzyga is studied in Polish folklore scholarship and comparative vampirology. The Witcher media franchise has prompted renewed popular and academic interest in the creature."
   },
-  "sources": []
+
+  "sources": [
+    {
+      "id": "wikipedia-strzyga",
+      "type": "website",
+      "title": "Strzyga",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Strzyga",
+      "accessed": "2026-05-08"
+    },
+    {
+      "id": "reymont-chlopi",
+      "type": "book",
+      "title": "Chłopi (The Peasants)",
+      "authors": ["Władysław Stanisław Reymont"],
+      "publication": "Various (originally serialized in Tygodnik Ilustrowany)",
+      "date": "1904"
+    },
+    {
+      "id": "barber-1988",
+      "type": "book",
+      "title": "Vampires, Burial, and Death: Folklore and Reality",
+      "authors": ["Paul Barber"],
+      "publication": "Yale University Press",
+      "date": "1988",
+      "isbn": "978-0300048599"
+    },
+    {
+      "id": "ovid-fasti",
+      "type": "archive",
+      "title": "Fasti",
+      "authors": ["Ovid"],
+      "date": "0008-01-01",
+      "notes": "Latin source for the strix tradition; Book VI describes the blood-drinking nocturnal strix as direct ancestor of the strzyga"
+    }
+  ]
 }
